@@ -1,0 +1,70 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#000;
+    color:#fff;
+    font-family:Arial,sans-serif;
+    text-align:center;
+}
+
+header{
+    padding:20px;
+    font-size:24px;
+    font-weight:bold;
+}
+
+video{
+    width:95%;
+    max-width:500px;
+    border-radius:20px;
+    background:#222;
+}
+
+.controls{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    margin:20px;
+}
+
+button{
+    border:none;
+    cursor:pointer;
+}
+
+#capture{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    background:white;
+    font-size:40px;
+}
+
+#switchCamera{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:#333;
+    color:white;
+    font-size:25px;
+}
+
+h2{
+    margin:20px 0;
+}
+
+#gallery{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+    padding:15px;
+}
+
+#gallery video{
+    width:100%;
+    border-radius:15px;
+}
